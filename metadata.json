@@ -1,0 +1,9 @@
+{
+  "name": "Astraea Nexus",
+  "description": "The world's most advanced planetary-scale financial operating system, integrating personal wealth, corporate operations, Web3 ecosystems, and future-forward economic tracking with deep Gemini AI intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
